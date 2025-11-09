@@ -1,0 +1,36 @@
+/*div{
+    height: 100vh;
+    font-size: 50px;
+    color: blue;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+   background-image: radial-gradient(green,blue);
+}*/
+/*div{
+    height: 100vh;
+    font-size: 50px;
+    color: red;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+   background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/bebd95d…ve_5e75cfb4-3797-4f17-866b-181ff91a51dd_large.jpg");
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+   
+}*/
+body{
+    margin: 0%;
+}
+div{
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.759),rgba(0, 0, 0, 0.54)),url("https://assets.nflxext.com/ffe/siteui/vlv3/bebd95d0-65f9-41a9-9d12-4794db63653e/web/IN-en-20250922-TRIFECTA-perspective_5e75cfb4-3797-4f17-866b-181ff91a51dd_small.jpg");
+    background-repeat:no-repeat repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}

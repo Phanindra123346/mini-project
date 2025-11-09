@@ -1,0 +1,26 @@
+table{
+    width: 60%;   
+}
+#nth-row{
+    border: 2px solid lightgray;
+    background-color: beige;
+    text-align: left;
+    color: black;
+}
+#first-row{
+    background-color: grey; 
+    color: white;
+    text-align: left;
+    height: 30px;
+    bottom: 2px green;
+    border-bottom-left-radius: 2px rgba(0, 128, 0, 0.322);
+}
+#second-row{
+    color: white;
+    background-color: green;
+}
+#third-row{
+    color: white;
+    background-color: red;
+}
+
